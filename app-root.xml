@@ -1,0 +1,61 @@
+/* Tema dark estilo iOS Calculator */
+.page {
+  background-color: #0b0e14;
+}
+
+.calc {
+  padding: 12;
+  background-color: #0b0e14;
+}
+
+/* Visor */
+.visor-box {
+  padding: 16 18;
+}
+.expr {
+  color: #7a828f;
+  font-size: 22;
+  text-align: right;
+  margin-bottom: 4;
+}
+.result {
+  color: #ffffff;
+  font-size: 64;
+  font-weight: bold;
+  text-align: right;
+}
+.result.error {
+  color: #f2544d;
+}
+
+/* Botões */
+.btn {
+  font-size: 28;
+  font-weight: bold;
+  margin: 6;
+  border-radius: 40;
+  height: 70;
+  color: #ffffff;
+  background-color: #1c2230;
+}
+.btn:highlighted {
+  background-color: #2a3142;
+}
+.btn.op {
+  background-color: #9b7bf0;
+  color: #ffffff;
+}
+.btn.op:highlighted {
+  background-color: #b095f5;
+}
+.btn.equals {
+  background-color: #2bd18a;
+  color: #06231a;
+}
+.btn.fn {
+  background-color: #2b3445;
+  color: #2bd18a;
+}
+.btn.zero {
+  text-align: center;
+}

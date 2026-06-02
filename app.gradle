@@ -1,0 +1,11 @@
+import { EventData, Page } from "@nativescript/core";
+import { CalcViewModel } from "./main-view-model";
+
+/**
+ * Code-behind da View: liga a Page ao ViewModel definindo o bindingContext.
+ * Chamado pelo evento navigatingTo declarado no main-page.xml.
+ */
+export function navigatingTo(args: EventData): void {
+  const page = <Page>args.object;
+  page.bindingContext = new CalcViewModel();
+}
